@@ -1,5 +1,3 @@
-# Preliminary Considerations
-
 To create something great, you need to plan ahead even before starting. Even more so if the project will span over a lot of time.
 
 This project, when finished, is supposed to display electropherograms. I'm entirely sure that's just a regular chart with some stuff extra. So that's where we're starting.
