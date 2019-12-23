@@ -1,4 +1,5 @@
 Welcome to the charts wiki!
 
 * [Preliminary Considerations](Preliminary-Considerations)
-* [Examples](Examples)
+* [GUI Examples](GUI-Examples)
+* [Chart Examples](Chart-Examples)
