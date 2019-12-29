@@ -3,7 +3,10 @@ The release was set up using [this guide](https://dzone.com/articles/publish-you
 # Pre-Release Steps
 
 1. Check TODOs and FIXMEs: Create issues for the next milestone(s) or fix them
-1. Update documentation (run `clean verify -Pdoc` or the Eclipse launch config "Create Doc.launch"); commit code and wiki
+1. Update documentation 
+    - run `clean verify -Pdoc -Dexamples-files-dir=../charts.wiki/` or the Eclipse launch config "Create Doc.launch"
+    - commit code and wiki
+    - check that wiki pages are not broken
 
 
 # Release
