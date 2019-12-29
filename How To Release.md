@@ -1,4 +1,4 @@
-The release was set up using [this guide](https://dzone.com/articles/publish-your-artifacts-to-maven-central).
+The release was set up using [this guide](https://dzone.com/articles/publish-your-artifacts-to-maven-central). It was committed for issue [#22 Make Releaseable](https://github.com/slothsoft/charts/issues/22).
 
 # Pre-Release Steps
 
@@ -11,17 +11,21 @@ The release was set up using [this guide](https://dzone.com/articles/publish-you
 
 # Release
 
-    mvn clean
-    mvn release:prepare
+(TODO: the release tag is still questioned)
+
+    mvn clean release:prepare -DreleaseVersion=0.1.0 -DdevelopmentVersion=0.2.0-SNAPSHOT -DscmCommentPrefix="[#26] " 
     mvn release:perform
     
-    git push–tags
+    git push origin -–tags
     git push origin master
 
 
 # Post-Release Steps
 
-1. <nothing yet>
+1. Check that the project got released to [Sonatype](https://oss.sonatype.org/)
+2. Create a GitHub release from the freshly created tag; the description should be taken from the README.md
+    - **Title:** v&lt;version>
+    - **Description:** &lt;version description>: &#91;Issues](https://github.com/slothsoft/charts/milestone/x?closed=1)
 
 
 # New Milestone
