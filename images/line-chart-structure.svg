@@ -25,9 +25,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="1.979899"
-     inkscape:cx="88.097996"
-     inkscape:cy="32.91926"
+     inkscape:zoom="2.8000001"
+     inkscape:cx="8.7763678"
+     inkscape:cy="51.367746"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -212,15 +212,17 @@
     </g>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:3.52777767px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#22280b;fill-opacity:1;stroke:none;stroke-width:0.26458332;"
+       style="font-style:normal;font-weight:normal;font-size:3.52777767px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#22280b;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        x="72.859917"
        y="80.03717"
-       id="text4620-3"><tspan
+       id="text4620-3"
+       inkscape:export-xdpi="199"
+       inkscape:export-ydpi="199"><tspan
          sodipodi:role="line"
          id="tspan4618-3"
          x="72.859917"
          y="80.03717"
-         style="font-size:1.41111112px;line-height:0;stroke-width:0.26458332;fill:#22280b;">(4) Graph</tspan></text>
+         style="font-size:1.41111112px;line-height:0;fill:#22280b;stroke-width:0.26458332">(5) Graph</tspan></text>
     <rect
        style="opacity:1;fill:#cdde87;fill-opacity:1;stroke:none;stroke-width:0.75503933;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.98444441"
        id="rect4520-7-9-5"
