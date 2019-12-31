@@ -3,7 +3,7 @@ This library is supposed to run on potentially many GUI frameworks, all with sim
 Example code for the frameworks can be found [here](https://github.com/slothsoft/charts/tree/master/examples/src/main/java).
 
 
-| Feature | [SWT ChartControl](https://slothsoft.github.io/charts/de/slothsoft/charts/swt/ChartControl) |  [Swing ChartControl](https://slothsoft.github.io/charts/de/slothsoft/charts/swing/ChartControl) |
+| Feature | [SWT](https://slothsoft.github.io/charts/de/slothsoft/charts/swt/ChartControl) |  [Swing](https://slothsoft.github.io/charts/de/slothsoft/charts/swing/ChartControl) |
 | ------- | ------------------------------------------------------------------------------ |------------------------------------------------------------------------------ |
 | **1) Redraw on all changes** | ✅  |  ✅  |  
 | **Move line chart via mouse** | ✅ ([Class](https://slothsoft.github.io/charts/de/slothsoft/charts/swt/MoveLineChartByMouseListener))  |  ✅ ([Class](https://slothsoft.github.io/charts/de/slothsoft/charts/swing/MoveLineChartByMouseListener))  | 
