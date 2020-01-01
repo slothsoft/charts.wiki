@@ -6,3 +6,7 @@
 
 ![Swing](gc-examples/swing.png) 
 
+# SVG
+
+![SVG](gc-examples/svg.svg) 
+
