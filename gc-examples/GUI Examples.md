@@ -1,12 +1,12 @@
 # SWT
 
-![SWT](gc-examples/swt.png) 
+![SWT](chart-examples/swt.png) 
 
 # Swing
 
-![Swing](gc-examples/swing.png) 
+![Swing](chart-examples/swing.png) 
 
 # SVG
 
-![SVG](gc-examples/svg.svg) 
+[![SVG](chart-examples/svg.png)](chart-examples/svg.svg) 
 
