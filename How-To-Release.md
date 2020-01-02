@@ -16,10 +16,10 @@ The release was set up using [this guide](https://dzone.com/articles/publish-you
 
 (TODO: the release tag is still questioned)
 
-    mvn clean release:prepare -DreleaseVersion=0.1.0 -DdevelopmentVersion=0.2.0-SNAPSHOT -DscmCommentPrefix="[#26] " 
+    mvn clean release:prepare -DreleaseVersion=0.1.0 -DdevelopmentVersion=0.2.0-SNAPSHOT -DscmCommentPrefix="[#26] " -B
     mvn release:perform
     
-    git push origin -–tags
+    git push origin -â€“tags
     git push origin master
 
 
