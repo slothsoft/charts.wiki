@@ -7,6 +7,9 @@ The release was set up using [this guide](https://dzone.com/articles/publish-you
     - run `clean verify -Pdoc -Dexamples-files-dir=../charts.wiki/` or the Eclipse launch config "Create Doc.launch"
     - commit code and wiki
     - check that wiki pages are not broken
+1. Update README.md with the planned version
+    - **Getting Started** > **Installing** - change Maven version
+    - **Versions** - add new milestone / version here
 
 
 # Release
@@ -31,6 +34,3 @@ The release was set up using [this guide](https://dzone.com/articles/publish-you
 # New Milestone
 
 1. Plan milestone in the GitHub issues
-1. Update README.md with the planned version
-    - **Getting Started** > **Installing** - change Maven version
-    - **Versions** - add new milestone / version here
